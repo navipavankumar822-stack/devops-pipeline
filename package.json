@@ -1,0 +1,22 @@
+{
+  "name": "devops-pipeline",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "run" : "node index.js",
+    "test" : "node text.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/navipavankumar822-stack/devops-pipeline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/navipavankumar822-stack/devops-pipeline/issues"
+  },
+  "homepage": "https://github.com/navipavankumar822-stack/devops-pipeline#readme"
+}
